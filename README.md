@@ -138,6 +138,7 @@
 - [Modulos](https://www.modulos.ai/) - Swiss-based AI governance platform connecting frameworks, requirements, controls, and evidence into a governance graph.
 - [Dataiku EU AI Act Readiness](https://www.dataiku.com/solutions/catalog/eu-ai-act-readiness/) - Governance workflow blueprints and compliance management.
 - [Fiddler AI](https://www.fiddler.ai/) - Full-stack AI observability with model monitoring, SHAP-based explainability, and fairness checks.
+- [YPipe](https://ypipe.com) - On-premise AI workspace for EU AI Act Art. 10–14 provenance and scoped MCP data minimization.
 
 ### EU AI Act-Specific Tools
 
