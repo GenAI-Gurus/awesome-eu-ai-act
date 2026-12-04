@@ -154,6 +154,7 @@
 - [EU AI Act Check](https://i6eal.de/eu-ai-act-check/) - German-language browser tool for preliminary AI Act risk classification and obligations.
 - [Scanara](https://scanara.io/en/) - Scans code and docs, classifies AI system risk, and generates EU AI Act compliance dossiers.
 - [Retrace](https://github.com/juw12/retrace) - Open-source scanner that reports AI chatbots and AI-notice wording on a website (Art. 50 evidence).
+- [AI Register](https://harishindl.github.io/ai-register/) - Browser-based AI inventory and Article 4 AI literacy record with audit report and Excel export.
 
 ---
 
