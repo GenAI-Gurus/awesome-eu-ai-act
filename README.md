@@ -154,6 +154,7 @@
 - [EU AI Act Check](https://i6eal.de/eu-ai-act-check/) - German-language browser tool for preliminary AI Act risk classification and obligations.
 - [Scanara](https://scanara.io/en/) - Scans code and docs, classifies AI system risk, and generates EU AI Act compliance dossiers.
 - [Retrace](https://github.com/juw12/retrace) - Open-source scanner that reports AI chatbots and AI-notice wording on a website (Art. 50 evidence).
+- [Global Visions EU AI Act Classifier](https://globalvisions.it/apps/eu-ai-act-checker/) - Free EU AI Act risk-tier classifier (Art. 5, Annex III, GPAI, Art. 50); optional paid pack.
 
 ---
 
