@@ -179,6 +179,7 @@
 - [AI Act Engineering](https://github.com/visenger/aiact-engineering) - Curated reference list for engineering practices ensuring AI systems comply with AI Act regulations.
 - [AI Act Technical Documentation Assessment Tools](https://github.com/Francesco-Sovrano/AI-Act-Compliance-Technical-Documentation-Assessment-Tools) - Research replication package for using AI to draft Annex IV-compliant technical documentation.
 - [AIR Blackbox](https://github.com/airblackbox) - Open-source trust infrastructure with 39 EU AI Act compliance checks, decision traceability, and audit chains across 11 PyPI packages.
+- [Article 50 & GEO Micro-API](https://github.com/xiaomo945/kdp-geo-micro-api) - Open-source Cloudflare Worker and Apify Actor auditing URLs for EU AI Act Article 50 tags.
 
 ### Risk Assessment & Classification
 
