@@ -163,6 +163,7 @@
 - [ISMS Copilot AI Act Risk Checker](https://www.ismscopilot.com/resources/eu-ai-act-risk-checker) - Browser tool for preliminary EU AI Act risk classification.
 - [Retrace](https://github.com/juw12/retrace) - Open-source scanner that reports AI chatbots and AI-notice wording on a website (Art. 50 evidence).
 - [AI Register](https://harishindl.github.io/ai-register/) - Browser-based AI inventory and Article 4 AI literacy record with audit report and Excel export.
+- [AI Literacy Check (Art. 4)](https://lerider.com/kennis/ai-literacy-check/) - Nine-question self-check for Article 4 literacy measures and supporting records.
 
 ---
 
