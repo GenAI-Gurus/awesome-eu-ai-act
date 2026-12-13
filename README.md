@@ -152,6 +152,7 @@
 - [ComplyLayer](https://complylayer.com/) - AI inventory, risk classification, role-scoped documents and Article 4 acknowledgement records.
 - [AIComplianceHub](https://www.aicompliancehub.nl/) - Dutch-language EU AI Act platform: AI register, risk classification, AI literacy e-learning.
 - [AI Disclosure Kit](https://disclosekit.com) - Generates Article 50 disclosure templates for AI transparency notices.
+- [Tellmark](https://tellmark.si) - Article 50 marking: C2PA for AI images, audio and video, invisible watermarks on images and audio.
 - [AI Interaction Transparency Snippets](https://github.com/NlDev-hub/ai-interaction-transparency-snippets) - Source-traced examples for AI-chat and synthetic-content notices.
 - [The AI Act Clock](https://ascentis-ai.com/ai-act-clock/) - AI Act obligation and deadline questionnaire with an open JSON ruleset.
 - [EU AI Act Check](https://i6eal.de/eu-ai-act-check/) - German-language browser tool for preliminary AI Act risk classification and obligations.
