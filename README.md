@@ -345,6 +345,7 @@ Practical templates, checklists, and assessment materials for AI Act readiness, 
 - [EU AI Regulation Decoded](https://euaird.vercel.app/) - Open dataset linking EU AI Act obligations to implementation evidence.
 - [Chatbots and the AI Act: what to display for Article 50 (Taumin)](https://taumin.com/en/guides/chatbot-article-50/) - Where to show the AI disclosure on a chatbot, with sample sentences in six EU languages.
 - [AI Acceptable Use Policy Template (NexoDocs)](https://nexodocs.com/en/guides/ai-acceptable-use-policy-template) - Free editable Word policy for staff use of generative AI, supporting Article 4 AI literacy.
+- [AI Policy Guide for Small Businesses (Chartia)](https://chartia.fr/modele-charte-ia) - French overview of seven staff AI policy clauses, with free previews and a paid kit.
 - [EU AI Act Recruitment Checklist (Northstar)](https://northstar.builtbyangelo.co/eu-ai-act-recruitment-checklist.html) - Free Annex III CV-screening checklist with vendor questions and a worked evidence example.
 - [hireburn](https://github.com/arsentev-ai/hireburn) - Python CLI checking AI-interview disclosure in hiring (Annex III) against EU and US rules. MIT.
 
