@@ -195,6 +195,7 @@
 
 - [EU AI Act Interactive Guide](https://github.com/niranjanxprt/eu-ai-act) - Comprehensive interactive guide for startups and SMEs with compliance checker and risk assessment.
 - [Hugging Face EU AI Act Guide for OSS Developers](https://github.com/huggingface/blog/blob/main/eu-ai-act-for-oss-developers.md) - Official guide covering obligations for GPAI models, copyright compliance, and documentation requirements.
+- [EU AI Act Logging Requirements for High-Risk AI](https://ctxflow.sh/blog/eu-ai-act-logging-requirements/) - Articles 12, 19 and 26 explained: what to log, who keeps logs, retention.
 
 ### AI Agent Governance
 
