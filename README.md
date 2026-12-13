@@ -153,6 +153,7 @@
 - [Hyperproof](https://hyperproof.io/) - Compliance operations with automation for evidence collection and control mapping.
 - [ComplyACT AI](https://complyactai.com/blog/software-for-compliance-management) - Auto-classifies AI systems, generates audit-ready Annex IV documentation, and provides continuous monitoring.
 - [SetAIComply](https://www.setaicomply.com/tools/risk-checker) - Free client-side AI Act risk-tier checker in all 24 EU languages; embeddable.
+- [Art50Mark](https://art50mark.com/tools/c2pa-checker) - Browser tool for inspecting C2PA metadata and adding visible AI disclosure badges.
 - [ComplyLayer](https://complylayer.com/) - AI inventory, risk classification, role-scoped documents and Article 4 acknowledgement records.
 - [AIComplianceHub](https://www.aicompliancehub.nl/) - Dutch-language EU AI Act platform: AI register, risk classification, AI literacy e-learning.
 - [AI Disclosure Kit](https://disclosekit.com) - Generates Article 50 disclosure templates for AI transparency notices.
