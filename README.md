@@ -216,6 +216,7 @@
 - [EATF](https://tyche.institute/eatf/) - Appraisal profiles, verifiers, and test vectors for AI agent action evidence.
 - [Bifrost](https://github.com/maximhq/bifrost) - Open-source Go gateway for LLM and MCP traffic with routing, request logging, and usage controls.
 - [Mandare](https://github.com/mandarelabs/mandare) - New open-source gateway: spend limits and a tamper-evident ledger for AI agent LLM calls.
+- [Speakeasy control plane](https://github.com/speakeasy-api/gram) - MCP gateway with identity-scoped tool permissions, per-action policies, and audit logs.
 - [Tracekit](https://github.com/Cygnux-Labs/Tracekit) - Gates agent tool calls (allow, deny, ask a person) and signs each into an offline-verifiable log.
 - [SayFirst](https://github.com/fredaime/sayfirst-control-plane/blob/main/docs/EU-AI-ACT.md) - Open-source agent control plane: logs each decision, holds actions for a person's approval.
 - [solvi](https://github.com/solvi-ai/solvi) - Python decision runtime: rule checks, human escalation, hash-chained replayable audit trail.
