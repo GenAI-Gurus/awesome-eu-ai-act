@@ -144,6 +144,7 @@
 
 - [Vanta EU AI Act](https://www.vanta.com/products/eu-ai-act) - Compliance automation with risk classification, evidence reuse from NIST AI RMF/ISO 42001, and continuous monitoring.
 - [FairNow](https://fairnow.ai/guide/use-fairnow-to-easily-prepare-for-the-eu-ai-act/) - Centralized AI inventory, automated bias audits, and a 2-minute AI Compliance Checker.
+- [Veritome AI Governance](https://veritome.eu) - AI governance workspace for EU AI Act classification and compliance across multiple frameworks.
 - [Kertos](https://www.kertos.io/) - EU-focused platform supporting EU AI Act, GDPR, and ISO 27001 with AI-driven automation.
 - [Hyperproof](https://hyperproof.io/) - Compliance operations with automation for evidence collection and control mapping.
 - [ComplyACT AI](https://complyactai.com/blog/software-for-compliance-management) - Auto-classifies AI systems, generates audit-ready Annex IV documentation, and provides continuous monitoring.
