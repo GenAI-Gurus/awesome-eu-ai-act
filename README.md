@@ -335,6 +335,7 @@ Practical templates, checklists, and assessment materials for AI Act readiness, 
 ### Compliance Checklists
 
 - [EU AI Act Compliance Matrix (IAPP)](https://iapp.org/resources/article/eu-ai-act-compliance-matrix) - Downloadable charts mapping requirements by operator type across risk categories.
+- [Azoth](https://github.com/PsiDai/ai-compliance-mapping) - Draft crosswalk of 35 controls to the EU AI Act, NIST AI RMF and ISO/IEC 42001.
 - [EU AI Act Compliance Checklist (DPO Europe)](https://data-privacy-office.eu/usefull-materials/the-eu-ai-act-compliance-checklist/) - Step-by-step checklist organized by risk category.
 - [Essential Checklist for EU AI Act Compliance (OneTrust)](https://www.onetrust.com/resources/essential-checklist-for-responsible-eu-ai-act-compliance-checklist/) - Downloadable with scope insights and compliance foundations.
 - [AI Act Compliance Checklist (Vanta)](https://www.vanta.com/resources/eu-ai-act-checklist) - Links AI Act compliance to ISO 42001 certification.
