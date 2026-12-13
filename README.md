@@ -142,6 +142,7 @@
 - [Vidai Control Room](https://vidaicontrol.com/platform/regulatory-governance/) - Commercial AI gateway with an EU AI Act policy pack, a risk register and retention settings.
 - [Dataiku EU AI Act Readiness](https://www.dataiku.com/solutions/catalog/eu-ai-act-readiness/) - Governance workflow blueprints and compliance management.
 - [Fiddler AI](https://www.fiddler.ai/) - Full-stack AI observability with model monitoring, SHAP-based explainability, and fairness checks.
+- [YPipe](https://ypipe.com) - On-premises AI workspace with MCP integration and chained execution logs for Article 12.
 
 ### EU AI Act-Specific Tools
 
