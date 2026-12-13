@@ -123,6 +123,7 @@
 - [AI Law Radar](https://ailawradar.com) - Primary-sourced tracker for AI regulation obligations and deadlines, including EU AI Act updates.
 - [EU AI Act Dates After the Digital Omnibus (Meilynx)](https://www.meilynx.com/reference/eu-ai-act-obligation-timeline) - Each obligation, its article, and its application date as amended by Regulation (EU) 2026/1744.
 - [AI Act guide (Cybersecurity Database)](https://www.cybersecuritydatabase.org/en/guides/ai-act/) - Free guide to the AI Act from a cybersecurity angle, with dates and links to the CRA and NIS 2.
+- [EU AI Act Article 50 Labeling Requirements (BigPipe)](https://bigpipe.agency/ai-disclosure-requirements/eu-ai-act) - Article 50 duties for AI content and chatbots, quoted from the Act and guidelines. CC BY data.
 
 ---
 
