@@ -470,6 +470,7 @@ Practical templates, checklists, and assessment materials for AI Act readiness, 
 - [Adversarial Robustness Toolbox (IBM/Linux Foundation)](https://github.com/Trusted-AI/adversarial-robustness-toolbox) - Comprehensive framework for evaluating ML security with attacks, defenses, and metrics.
 - [CleverHans](https://github.com/cleverhans-lab/cleverhans) - Library for creating adversarial attacks and benchmarking model robustness.
 - [Counterfit (Microsoft)](https://github.com/Azure/counterfit) - Command-line tool for orchestrating adversarial attacks and testing ML models.
+- [sentinel-scan-cli](https://github.com/Ventrova/sentinel-scan-cli) - CLI for testing LLM apps and MCP manifests for injection and poisoning risks.
 
 ### Privacy-Preserving ML
 
