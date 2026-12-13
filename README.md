@@ -332,6 +332,7 @@ Practical templates, checklists, and assessment materials for AI Act readiness, 
 - [AI Act Compliance Checklist (Vanta)](https://www.vanta.com/resources/eu-ai-act-checklist) - Links AI Act compliance to ISO 42001 certification.
 - [LLM Gateway Security Questionnaire](https://github.com/henrikdukefoss/llm-gateway-security-questionnaire) - Standard Compute’s vendor questionnaire for LLM gateways, including AI Act log retention.
 - [EU AI Act Risk Classification Decision Record](https://brandquill.app/eu-ai-act-risk-classification-assessment-template) - Free editable XLSX for documenting Article 5, Article 6, and Annex III classification evidence.
+- [Contexte Tech AI Act files](https://contextetech.com/dossiers-ai-act) - French AI system register, chatbot disclosure notice and training data summary templates.
 - [EU AI Act 90-Day Implementation Playbook (Secure Privacy)](https://secureprivacy.ai/blog/eu-ai-act-implementation-guide) - Structured sprint covering AI system inventory, risk classification, impact assessment, and governance.
 - [EU AI Regulation Decoded](https://euaird.vercel.app/) - Open dataset linking EU AI Act obligations to implementation evidence.
 - [Chatbots and the AI Act: what to display for Article 50 (Taumin)](https://taumin.com/en/guides/chatbot-article-50/) - Where to show the AI disclosure on a chatbot, with sample sentences in six EU languages.
