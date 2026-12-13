@@ -441,7 +441,6 @@ Practical templates, checklists, and assessment materials for AI Act readiness, 
 
 - [Evidently AI](https://www.evidentlyai.com/) - Open-source platform for evaluating, testing, and monitoring ML/LLM systems with data drift and quality reports.
 - [Arize AI](https://arize.com/) - Unified AI observability: experiment tracking, production monitoring, and LLM observability.
-- [WhyLabs](https://whylabs.ai/) - Privacy-preserving AI observability with real-time anomaly detection.
 - [NannyML](https://www.nannyml.com/) - Python library specializing in estimating model performance before ground truth arrives.
 
 ### Robustness & Adversarial Security
