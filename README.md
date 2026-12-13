@@ -332,6 +332,7 @@ Practical templates, checklists, and assessment materials for AI Act readiness, 
 - [EU AI Regulation Decoded](https://euaird.vercel.app/) - Open dataset linking EU AI Act obligations to implementation evidence.
 - [AI Acceptable Use Policy Template (NexoDocs)](https://nexodocs.com/en/guides/ai-acceptable-use-policy-template) - Free editable Word policy for staff use of generative AI, supporting Article 4 AI literacy.
 - [EU AI Act Recruitment Checklist (Northstar)](https://northstar.builtbyangelo.co/eu-ai-act-recruitment-checklist.html) - Free Annex III CV-screening checklist with vendor questions and a worked evidence example.
+- [hireburn](https://github.com/arsentev-ai/hireburn) - Python CLI checking AI-interview disclosure in hiring (Annex III) against EU and US rules. MIT.
 
 ### FRIA Templates (Fundamental Rights Impact Assessment)
 
