@@ -121,7 +121,10 @@
 - [AI Act Explorer (FLI)](https://artificialintelligenceact.eu/ai-act-explorer/) - Interactive browsing by title, chapter, article, and recital.
 - [EU AI Act Compliance Checker (FLI)](https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/) - Free tool to determine whether an AI system falls under AI Act obligations.
 - [AI Law Radar](https://ailawradar.com) - Primary-sourced tracker for AI regulation obligations and deadlines, including EU AI Act updates.
+- [Reglog](https://reglog.io) - Source-linked changelog of EU AI Act changes, dates and role-based obligations.
 - [EU AI Act Dates After the Digital Omnibus (Meilynx)](https://www.meilynx.com/reference/eu-ai-act-obligation-timeline) - Each obligation, its article, and its application date as amended by Regulation (EU) 2026/1744.
+- [AI Act guide (Cybersecurity Database)](https://www.cybersecuritydatabase.org/en/guides/ai-act/) - Free guide to the AI Act from a cybersecurity angle, with dates and links to the CRA and NIS 2.
+- [EU AI Act Article 50 Labeling Requirements (BigPipe)](https://bigpipe.agency/ai-disclosure-requirements/eu-ai-act) - Article 50 duties for AI content and chatbots, quoted from the Act and guidelines. CC BY data.
 
 ---
 
@@ -136,25 +139,37 @@
 - [ValidMind](https://validmind.com/) - AI governance platform with centralized governance, policies, workflows, and responsible AI controls.
 - [Lumenova AI](https://www.lumenova.ai/platform/) - Responsible AI governance with automated fairness assessments and governance workflows for non-technical staff.
 - [Modulos](https://www.modulos.ai/) - Swiss-based AI governance platform connecting frameworks, requirements, controls, and evidence into a governance graph.
+- [Vidai Control Room](https://vidaicontrol.com/platform/regulatory-governance/) - Commercial AI gateway with an EU AI Act policy pack, a risk register and retention settings.
 - [Dataiku EU AI Act Readiness](https://www.dataiku.com/solutions/catalog/eu-ai-act-readiness/) - Governance workflow blueprints and compliance management.
 - [Fiddler AI](https://www.fiddler.ai/) - Full-stack AI observability with model monitoring, SHAP-based explainability, and fairness checks.
+- [YPipe](https://ypipe.com) - On-premises AI workspace with MCP integration and chained execution logs for Article 12.
 
 ### EU AI Act-Specific Tools
 
 - [Vanta EU AI Act](https://www.vanta.com/products/eu-ai-act) - Compliance automation with risk classification, evidence reuse from NIST AI RMF/ISO 42001, and continuous monitoring.
 - [FairNow](https://fairnow.ai/guide/use-fairnow-to-easily-prepare-for-the-eu-ai-act/) - Centralized AI inventory, automated bias audits, and a 2-minute AI Compliance Checker.
+- [Veritome AI Governance](https://veritome.eu) - AI governance workspace for EU AI Act classification and compliance across multiple frameworks.
 - [Kertos](https://www.kertos.io/) - EU-focused platform supporting EU AI Act, GDPR, and ISO 27001 with AI-driven automation.
 - [Hyperproof](https://hyperproof.io/) - Compliance operations with automation for evidence collection and control mapping.
 - [ComplyACT AI](https://complyactai.com/blog/software-for-compliance-management) - Auto-classifies AI systems, generates audit-ready Annex IV documentation, and provides continuous monitoring.
 - [SetAIComply](https://www.setaicomply.com/tools/risk-checker) - Free client-side AI Act risk-tier checker in all 24 EU languages; embeddable.
+- [Art50Mark](https://art50mark.com/tools/c2pa-checker) - Browser tool for inspecting C2PA metadata and adding visible AI disclosure badges.
 - [ComplyLayer](https://complylayer.com/) - AI inventory, risk classification, role-scoped documents and Article 4 acknowledgement records.
+- [AIComplianceHub](https://www.aicompliancehub.nl/) - Dutch-language EU AI Act platform: AI register, risk classification, AI literacy e-learning.
 - [AI Disclosure Kit](https://disclosekit.com) - Generates Article 50 disclosure templates for AI transparency notices.
+- [Tellmark](https://tellmark.si) - Article 50 marking: C2PA for AI images, audio and video, invisible watermarks on images and audio.
 - [AI Interaction Transparency Snippets](https://github.com/NlDev-hub/ai-interaction-transparency-snippets) - Source-traced examples for AI-chat and synthetic-content notices.
+- [AI-Label](https://www.ai-label.app/en/) - Browser and Shopify tools for adding a visible AI icon and text to images, with a free tier.
 - [The AI Act Clock](https://ascentis-ai.com/ai-act-clock/) - AI Act obligation and deadline questionnaire with an open JSON ruleset.
 - [EU AI Act Check](https://i6eal.de/eu-ai-act-check/) - German-language browser tool for preliminary AI Act risk classification and obligations.
+- [StandardOS AI Act High-Risk Checker](https://getstandardos.com/ai-act/high-risk) - Free Article 6 and Annex III questionnaire, no account, cites the article behind each answer.
 - [Scanara](https://scanara.io/en/) - Scans code and docs, classifies AI system risk, and generates EU AI Act compliance dossiers.
+- [ISMS Copilot AI Act Risk Checker](https://www.ismscopilot.com/resources/eu-ai-act-risk-checker) - Browser tool for preliminary EU AI Act risk classification.
 - [Retrace](https://github.com/juw12/retrace) - Open-source scanner that reports AI chatbots and AI-notice wording on a website (Art. 50 evidence).
 - [EU AI Act Article 50 Checker](https://rulecalc.io/b2b-calc/eu-ai-act-checker.html) - Free 8-question self-assessment of Article 50 duties; drafts the disclosure notice in 4 languages.
+- [RemoveDog AI Metadata & C2PA Policy Tracker](https://remove.dog/policy-tracker) - Dataset of disclosure policies and C2PA/IPTC support across 71 platforms and AI tools.
+- [AI Register](https://harishindl.github.io/ai-register/) - Browser-based AI inventory and Article 4 AI literacy record with audit report and Excel export.
+- [AI Literacy Check (Art. 4)](https://lerider.com/kennis/ai-literacy-check/) - Nine-question self-check for Article 4 literacy measures and supporting records.
 
 ---
 
@@ -171,6 +186,7 @@
 - [Compl-AI](https://github.com/compl-ai/compl-ai) - Compliance-centered LLM evaluation framework with technical interpretation of the AI Act and benchmarking suite covering six core principles.
 - [@eucomplyhub/mcp-eu-ai-act](https://github.com/eucomplyhub/mcp-eu-ai-act) - MCP server for EU AI Act risk classification and Annex III analysis.
 - [PALO Framework](https://github.com/sev7enITA/PALOframework) - Local-first EU AI Act risk tiering, FRIA, lifecycle controls, and evidence workflows.
+- [Archon OS](https://github.com/michaelbeatman/ARCHON-OS) - Self-hosted multi-agent OS with EU AI Act Annex III inventory, Art. 50 guards & audit log.
 - [GOPAL](https://github.com/Principled-Evolution/gopal) - OPA/Rego policy library with 29 tested checks across 19 EU AI Act articles.
 
 ### Reference Implementations
@@ -180,6 +196,7 @@
 - [AI Act Engineering](https://github.com/visenger/aiact-engineering) - Curated reference list for engineering practices ensuring AI systems comply with AI Act regulations.
 - [AI Act Technical Documentation Assessment Tools](https://github.com/Francesco-Sovrano/AI-Act-Compliance-Technical-Documentation-Assessment-Tools) - Research replication package for using AI to draft Annex IV-compliant technical documentation.
 - [AIR Blackbox](https://github.com/airblackbox) - Open-source trust infrastructure with 39 EU AI Act compliance checks, decision traceability, and audit chains across 11 PyPI packages.
+- [EPI (epi-recorder)](https://github.com/mohdibrahimaiml/epi-recorder) - Records AI decisions in signed files that reviewers can verify offline.
 
 ### Risk Assessment & Classification
 
@@ -195,18 +212,25 @@
 ### Educational & Informational
 
 - [EU AI Act Interactive Guide](https://github.com/niranjanxprt/eu-ai-act) - Comprehensive interactive guide for startups and SMEs with compliance checker and risk assessment.
+- [EU AI Act Dataset](https://github.com/SimpleAct-Compliance/eu-ai-act-dataset) - Obligations, deadlines, Annex III, Art. 5 and fines as JSON, YAML and iCalendar (EN/DE).
 - [Hugging Face EU AI Act Guide for OSS Developers](https://github.com/huggingface/blog/blob/main/eu-ai-act-for-oss-developers.md) - Official guide covering obligations for GPAI models, copyright compliance, and documentation requirements.
+- [EU AI Act Logging Requirements for High-Risk AI](https://ctxflow.sh/blog/eu-ai-act-logging-requirements/) - Articles 12, 19 and 26 explained: what to log, who keeps logs, retention.
 
 ### AI Agent Governance
 
 - [Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) - Seven-package, MIT-licensed runtime governance system for autonomous AI agents covering all 10/10 OWASP Agentic Top 10 (2026) with EU AI Act, NIST AI RMF, HIPAA, and SOC 2 mappings. Enforces policy at <0.1ms p99 latency across LangChain, CrewAI, AutoGen, OpenAI Agents, Google ADK, and 8+ agent frameworks. Python, TypeScript, .NET, Rust, and Go (~900+ stars).
 - [agent-security-harness](https://github.com/msaleme/red-team-blue-team-agent-fabric) - Adversarial testing framework for autonomous agents with EU AI Act crosswalks.
 - [Vaara](https://github.com/vaaraio/vaara) - Python runtime evidence layer for AI agents: policy-gated tool calls, hash-chained tamper-evident audit trails with external time anchoring, and independently verifiable execution receipts, aligned with EU AI Act Article 14 (human oversight) and Article 12 (record-keeping). AGPL-3.0-or-later.
+- [PICEE-PA](https://github.com/valeriolombardi/governed-ai-pa) - Python guard and MCP middleware with human approval gates and a hash-chained audit log.
 - [EATF](https://tyche.institute/eatf/) - Appraisal profiles, verifiers, and test vectors for AI agent action evidence.
 - [Bifrost](https://github.com/maximhq/bifrost) - Open-source Go gateway for LLM and MCP traffic with routing, request logging, and usage controls.
 - [Mandare](https://github.com/mandarelabs/mandare) - New open-source gateway: spend limits and a tamper-evident ledger for AI agent LLM calls.
+- [Speakeasy control plane](https://github.com/speakeasy-api/gram) - MCP gateway with identity-scoped tool permissions, per-action policies, and audit logs.
 - [Tracekit](https://github.com/Cygnux-Labs/Tracekit) - Gates agent tool calls (allow, deny, ask a person) and signs each into an offline-verifiable log.
+- [SayFirst](https://github.com/fredaime/sayfirst-control-plane/blob/main/docs/EU-AI-ACT.md) - Open-source agent control plane: logs each decision, holds actions for a person's approval.
 - [solvi](https://github.com/solvi-ai/solvi) - Python decision runtime: rule checks, human escalation, hash-chained replayable audit trail.
+- [OpenProxyAI](https://github.com/Rayyan-Oumlil/OpenProxyAI) - Open-source LLM gateway with data-class routing, policy blocks and an audit trail.
+- [Verdict Ledger](https://github.com/huv0310-arch/verdict-ledger) - Hash-chained AI decision log with HMAC-authenticated checkpoints and challenge receipts.
 
 ### AGT Implementation References
 
@@ -272,6 +296,7 @@
 - [NIST AI RMF](https://www.nist.gov/artificial-intelligence/ai-standards) - NIST's central page for AI standards including the AI RMF.
 - [NIST AI RMF Crosswalks](https://www.nist.gov/itl/ai-risk-management-framework/crosswalks-nist-artificial-intelligence-risk-management-framework) - Official mappings to ISO/IEC 23894 and the EU AI Act.
 - [ISO 42001 & NIST AI RMF for EU AI Act Compliance (CSA)](https://cloudsecurityalliance.org/blog/2025/01/29/how-can-iso-iec-42001-nist-ai-rmf-help-comply-with-the-eu-ai-act) - Cloud Security Alliance mapping specific AI Act articles to both frameworks.
+- [Four-Way Framework Crosswalk (Annexwright)](https://annexwright.com/iso-42001-crosswalk/Four-Way-Framework-Crosswalk.xlsx) - Free XLSX mapping ISO/IEC 42001 controls to NIST AI RMF, EU AI Act articles and ISO/IEC 27001.
 
 ### CEN/CENELEC Standardization (JTC 21)
 
@@ -312,13 +337,21 @@ Practical templates, checklists, and assessment materials for AI Act readiness, 
 ### Compliance Checklists
 
 - [EU AI Act Compliance Matrix (IAPP)](https://iapp.org/resources/article/eu-ai-act-compliance-matrix) - Downloadable charts mapping requirements by operator type across risk categories.
+- [Azoth](https://github.com/PsiDai/ai-compliance-mapping) - Draft crosswalk of 35 controls to the EU AI Act, NIST AI RMF and ISO/IEC 42001.
 - [EU AI Act Compliance Checklist (DPO Europe)](https://data-privacy-office.eu/usefull-materials/the-eu-ai-act-compliance-checklist/) - Step-by-step checklist organized by risk category.
 - [Essential Checklist for EU AI Act Compliance (OneTrust)](https://www.onetrust.com/resources/essential-checklist-for-responsible-eu-ai-act-compliance-checklist/) - Downloadable with scope insights and compliance foundations.
 - [AI Act Compliance Checklist (Vanta)](https://www.vanta.com/resources/eu-ai-act-checklist) - Links AI Act compliance to ISO 42001 certification.
+- [LLM Gateway Security Questionnaire](https://github.com/henrikdukefoss/llm-gateway-security-questionnaire) - Standard Compute’s vendor questionnaire for LLM gateways, including AI Act log retention.
 - [EU AI Act Risk Classification Decision Record](https://brandquill.app/eu-ai-act-risk-classification-assessment-template) - Free editable XLSX for documenting Article 5, Article 6, and Annex III classification evidence.
+- [Contexte Tech AI Act files](https://contextetech.com/dossiers-ai-act) - French AI system register, chatbot disclosure notice and training data summary templates.
 - [EU AI Act 90-Day Implementation Playbook (Secure Privacy)](https://secureprivacy.ai/blog/eu-ai-act-implementation-guide) - Structured sprint covering AI system inventory, risk classification, impact assessment, and governance.
+- [AI Governance Templates (NosisTech)](https://github.com/nosistech/governance-templates) - AI policy, tool register, vendor questionnaire and incident response templates in Word and Excel.
 - [EU AI Regulation Decoded](https://euaird.vercel.app/) - Open dataset linking EU AI Act obligations to implementation evidence.
+- [Chatbots and the AI Act: what to display for Article 50 (Taumin)](https://taumin.com/en/guides/chatbot-article-50/) - Where to show the AI disclosure on a chatbot, with sample sentences in six EU languages.
 - [AI Acceptable Use Policy Template (NexoDocs)](https://nexodocs.com/en/guides/ai-acceptable-use-policy-template) - Free editable Word policy for staff use of generative AI, supporting Article 4 AI literacy.
+- [AI Policy Guide for Small Businesses (Chartia)](https://chartia.fr/modele-charte-ia) - French overview of seven staff AI policy clauses, with free previews and a paid kit.
+- [EU AI Act Recruitment Checklist (Northstar)](https://northstar.builtbyangelo.co/eu-ai-act-recruitment-checklist.html) - Free Annex III CV-screening checklist with vendor questions and a worked evidence example.
+- [hireburn](https://github.com/arsentev-ai/hireburn) - Python CLI checking AI-interview disclosure in hiring (Annex III) against EU and US rules. MIT.
 
 ### FRIA Templates (Fundamental Rights Impact Assessment)
 
@@ -344,6 +377,7 @@ Practical templates, checklists, and assessment materials for AI Act readiness, 
 - [EU AI Act Implementation Timeline (FPF)](https://fpf.org/wp-content/uploads/2025/04/FPF_EU_AI_Act_Timeline_R4_-_2025_Update.pdf) - Detailed visual timeline infographic (2025 update).
 - [EU AI Act Governance Architecture (FPF)](https://fpf.org/wp-content/uploads/2025/04/FPF_AI_Governance_Framework_IG_11x17_FINAL_-_2025_Update.pdf) - Visual framework mapping the AI Act's institutional architecture.
 - [EU AI Model Contractual Clauses (European Commission)](https://public-buyers-community.ec.europa.eu/communities/procurement-ai/resources/updated-eu-ai-model-contractual-clauses) - Model contractual clauses for AI procurement aligned with the AI Act.
+- [EU AI Act Timeline (Agent Index)](https://theagentindex.io/guides/eu-ai-act-timeline/) - Chronological milestone table with Commission Service Desk and OJ cites, plus Omnibus change notes.
 
 ---
 
@@ -382,6 +416,7 @@ Practical templates, checklists, and assessment materials for AI Act readiness, 
 - [Luiza's Newsletter (Luiza Jarovsky, PhD)](https://www.luizasnewsletter.com/) - 93,000+ subscribers covering AI legal and ethical challenges and rights.
 - [The AI Policy Newsletter (Alisar Mustafa)](https://alisarmustafa.substack.com/) - Global AI policy including EU AI Act, US state laws, and international developments.
 - [Thoughts on AI Policy (MIT & Harvard)](https://aipolicy.substack.com/) - Academic newsletter on AI accountability, transparency, and regulation.
+- [Synthetic Data News](https://syntheticdatanews.com) - Daily brief and weekly digest on synthetic data, AI governance and the EU AI Act, with sources.
 
 ### Websites & Blogs
 
@@ -442,7 +477,6 @@ Practical templates, checklists, and assessment materials for AI Act readiness, 
 
 - [Evidently AI](https://www.evidentlyai.com/) - Open-source platform for evaluating, testing, and monitoring ML/LLM systems with data drift and quality reports.
 - [Arize AI](https://arize.com/) - Unified AI observability: experiment tracking, production monitoring, and LLM observability.
-- [WhyLabs](https://whylabs.ai/) - Privacy-preserving AI observability with real-time anomaly detection.
 - [NannyML](https://www.nannyml.com/) - Python library specializing in estimating model performance before ground truth arrives.
 
 ### Robustness & Adversarial Security
@@ -450,6 +484,7 @@ Practical templates, checklists, and assessment materials for AI Act readiness, 
 - [Adversarial Robustness Toolbox (IBM/Linux Foundation)](https://github.com/Trusted-AI/adversarial-robustness-toolbox) - Comprehensive framework for evaluating ML security with attacks, defenses, and metrics.
 - [CleverHans](https://github.com/cleverhans-lab/cleverhans) - Library for creating adversarial attacks and benchmarking model robustness.
 - [Counterfit (Microsoft)](https://github.com/Azure/counterfit) - Command-line tool for orchestrating adversarial attacks and testing ML models.
+- [sentinel-scan-cli](https://github.com/Ventrova/sentinel-scan-cli) - CLI for testing LLM apps and MCP manifests for injection and poisoning risks.
 
 ### Privacy-Preserving ML
 
