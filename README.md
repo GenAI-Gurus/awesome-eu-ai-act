@@ -190,6 +190,8 @@
 
 ### Reference Implementations
 
+- **[SuiteMark](https://suitemark.org)** - Open standard (MIT OR Apache-2.0) and Rust CLI/MCP server (c2pa-project-cli) for offline-verifiable EU AI Act Art. 50(2)/50(4) human-oversight certificates and Art. 53(1)(c) --do-not-train machine-readable opt-outs. ([Docs](https://suitemark.dev))
+
 - [PRML / falsify](https://spec.falsify.dev/v0.1) - Open specification for pre-registering ML evaluation claims with tamper-evident hashes.
 - [Practical AI Act](https://github.com/aai-institute/practical-ai-act) - Implementation of a high-risk AI system per Chapter III using an open-source ML pipeline (Bavarian AI Act Accelerator).
 - [AI Act Engineering](https://github.com/visenger/aiact-engineering) - Curated reference list for engineering practices ensuring AI systems comply with AI Act regulations.
