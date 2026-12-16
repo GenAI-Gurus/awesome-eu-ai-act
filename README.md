@@ -230,6 +230,7 @@
 - [solvi](https://github.com/solvi-ai/solvi) - Python decision runtime: rule checks, human escalation, hash-chained replayable audit trail.
 - [OpenProxyAI](https://github.com/Rayyan-Oumlil/OpenProxyAI) - Open-source LLM gateway with data-class routing, policy blocks and an audit trail.
 - [Verdict Ledger](https://github.com/huv0310-arch/verdict-ledger) - Hash-chained AI decision log with HMAC-authenticated checkpoints and challenge receipts.
+- [AgentLeak](https://github.com/yagobski/agentleak) - Local privacy-leak tests for AI agents, with findings mapped to EU AI Act and GDPR controls.
 
 ### AGT Implementation References
 
