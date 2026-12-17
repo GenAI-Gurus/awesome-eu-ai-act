@@ -169,6 +169,7 @@
 - [RemoveDog AI Metadata & C2PA Policy Tracker](https://remove.dog/policy-tracker) - Dataset of disclosure policies and C2PA/IPTC support across 71 platforms and AI tools.
 - [AI Register](https://harishindl.github.io/ai-register/) - Browser-based AI inventory and Article 4 AI literacy record with audit report and Excel export.
 - [AI Literacy Check (Art. 4)](https://lerider.com/kennis/ai-literacy-check/) - Nine-question self-check for Article 4 literacy measures and supporting records.
+- [AI Chatbot Notice Check](https://ergini.com/tools/ai-chatbot-notice) - Checks if a chatbot or phone bot needs an Article 50(1) notice, with wording to paste (EN, DE).
 
 ---
 
