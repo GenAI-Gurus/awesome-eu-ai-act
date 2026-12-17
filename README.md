@@ -190,6 +190,7 @@
 - [PALO Framework](https://github.com/sev7enITA/PALOframework) - Local-first EU AI Act risk tiering, FRIA, lifecycle controls, and evidence workflows.
 - [Archon OS](https://github.com/michaelbeatman/ARCHON-OS) - Self-hosted multi-agent OS with EU AI Act Annex III inventory, Art. 50 guards & audit log.
 - [GOPAL](https://github.com/Principled-Evolution/gopal) - OPA/Rego policy library with 29 tested checks across 19 EU AI Act articles.
+- [humangate-admt-lite](https://github.com/pjrpjr/humangate-admt-lite) - Offline CLI verifying EU AI Act Art. 14 human oversight & Art. 86 replay via synthetic canaries.
 
 ### Reference Implementations
 
