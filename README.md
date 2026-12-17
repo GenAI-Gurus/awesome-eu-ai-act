@@ -143,6 +143,7 @@
 - [Dataiku EU AI Act Readiness](https://www.dataiku.com/solutions/catalog/eu-ai-act-readiness/) - Governance workflow blueprints and compliance management.
 - [Fiddler AI](https://www.fiddler.ai/) - Full-stack AI observability with model monitoring, SHAP-based explainability, and fairness checks.
 - [YPipe](https://ypipe.com) - On-premises AI workspace with MCP integration and chained execution logs for Article 12.
+- [BehindThisAI](https://www.behindthisai.com) - Public AI supplier profiles with dated sources on data use, human oversight and certifications.
 
 ### EU AI Act-Specific Tools
 
@@ -169,7 +170,6 @@
 - [RemoveDog AI Metadata & C2PA Policy Tracker](https://remove.dog/policy-tracker) - Dataset of disclosure policies and C2PA/IPTC support across 71 platforms and AI tools.
 - [AI Register](https://harishindl.github.io/ai-register/) - Browser-based AI inventory and Article 4 AI literacy record with audit report and Excel export.
 - [AI Literacy Check (Art. 4)](https://lerider.com/kennis/ai-literacy-check/) - Nine-question self-check for Article 4 literacy measures and supporting records.
-- [BehindThisAI](https://www.behindthisai.com) - Independent register of AI suppliers: GDPR, AI training, data location, ISO 27001, with sources.
 
 ---
 
