@@ -169,6 +169,7 @@
 - [RemoveDog AI Metadata & C2PA Policy Tracker](https://remove.dog/policy-tracker) - Dataset of disclosure policies and C2PA/IPTC support across 71 platforms and AI tools.
 - [AI Register](https://harishindl.github.io/ai-register/) - Browser-based AI inventory and Article 4 AI literacy record with audit report and Excel export.
 - [AI Literacy Check (Art. 4)](https://lerider.com/kennis/ai-literacy-check/) - Nine-question self-check for Article 4 literacy measures and supporting records.
+- [Radar AI Act Readiness](https://aiact.radarbg.com/) - EU AI Act risk classifier and Article 50 notice generator (free web app + MCP/x402 API).
 
 ---
 
