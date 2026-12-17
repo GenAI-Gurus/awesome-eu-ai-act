@@ -167,6 +167,7 @@
 - [Scanara](https://scanara.io/en/) - Scans code and docs, classifies AI system risk, and generates EU AI Act compliance dossiers.
 - [ISMS Copilot AI Act Risk Checker](https://www.ismscopilot.com/resources/eu-ai-act-risk-checker) - Browser tool for preliminary EU AI Act risk classification.
 - [Retrace](https://github.com/juw12/retrace) - Open-source scanner that reports AI chatbots and AI-notice wording on a website (Art. 50 evidence).
+- [EU AI Act Article 50 Checker](https://rulecalc.io/b2b-calc/eu-ai-act-checker.html) - Free self-assessment of Article 50 duties; drafts the disclosure notice in 4 languages.
 - [Awesome Compliance](https://awesomecompliance.com/eu-ai-act-software) - Paid platform for AI inventories, risk classification and draft FRIAs with expert review.
 - [RemoveDog AI Metadata & C2PA Policy Tracker](https://remove.dog/policy-tracker) - Dataset of disclosure policies and C2PA/IPTC support across 71 platforms and AI tools.
 - [AI Register](https://harishindl.github.io/ai-register/) - Browser-based AI inventory and Article 4 AI literacy record with audit report and Excel export.
