@@ -190,6 +190,7 @@
 - [PALO Framework](https://github.com/sev7enITA/PALOframework) - Local-first EU AI Act risk tiering, FRIA, lifecycle controls, and evidence workflows.
 - [Archon OS](https://github.com/michaelbeatman/ARCHON-OS) - Self-hosted multi-agent OS with EU AI Act Annex III inventory, Art. 50 guards & audit log.
 - [GOPAL](https://github.com/Principled-Evolution/gopal) - OPA/Rego policy library with 29 tested checks across 19 EU AI Act articles.
+- [Vestige](https://github.com/samvallad33/vestige) - Local Rust control plane for AI coding agents producing signed append-only Strata event logs and offline Ed25519 DSSE PR proofs without sending source code to a cloud proxy.
 
 ### Reference Implementations
 
