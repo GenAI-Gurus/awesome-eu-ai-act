@@ -172,6 +172,7 @@
 - [AI Register](https://harishindl.github.io/ai-register/) - Browser-based AI inventory and Article 4 AI literacy record with audit report and Excel export.
 - [AI Literacy Check (Art. 4)](https://lerider.com/kennis/ai-literacy-check/) - Nine-question self-check for Article 4 literacy measures and supporting records.
 - [AI Chatbot Notice Check](https://ergini.com/tools/ai-chatbot-notice) - Checks if a chatbot or phone bot needs an Article 50(1) notice, with wording to paste (EN, DE).
+- [Oversia AI Act Check](https://oversia.ai/check) - Free 5-question AI Act check for small firms in 6 languages, no sign-up.
 
 ---
 
