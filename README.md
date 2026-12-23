@@ -199,6 +199,7 @@
 - [AI Act Technical Documentation Assessment Tools](https://github.com/Francesco-Sovrano/AI-Act-Compliance-Technical-Documentation-Assessment-Tools) - Research replication package for using AI to draft Annex IV-compliant technical documentation.
 - [AIR Blackbox](https://github.com/airblackbox) - Open-source trust infrastructure with 39 EU AI Act compliance checks, decision traceability, and audit chains across 11 PyPI packages.
 - [EPI (epi-recorder)](https://github.com/mohdibrahimaiml/epi-recorder) - Records AI decisions in signed files that reviewers can verify offline.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) - Checks file hashes and archive consistency in a sample EU AI Act evidence pack offline.
 
 ### Risk Assessment & Classification
 
