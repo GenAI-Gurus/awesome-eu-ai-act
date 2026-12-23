@@ -144,6 +144,7 @@
 - [Fiddler AI](https://www.fiddler.ai/) - Full-stack AI observability with model monitoring, SHAP-based explainability, and fairness checks.
 - [YPipe](https://ypipe.com) - On-premises AI workspace with MCP integration and chained execution logs for Article 12.
 - [BehindThisAI](https://www.behindthisai.com) - Public AI supplier profiles with dated sources on data use, human oversight and certifications.
+- [AgentKeyRoute](https://agentkeyroute.com/eu-ai-act) - Commercial AI gateway mapping Articles 12, 14, 19, 21 to logs, approvals and evidence. Free plan.
 
 ### EU AI Act-Specific Tools
 
