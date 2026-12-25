@@ -190,6 +190,7 @@
 - [PALO Framework](https://github.com/sev7enITA/PALOframework) - Local-first EU AI Act risk tiering, FRIA, lifecycle controls, and evidence workflows.
 - [Archon OS](https://github.com/michaelbeatman/ARCHON-OS) - Self-hosted multi-agent OS with EU AI Act Annex III inventory, Art. 50 guards & audit log.
 - [GOPAL](https://github.com/Principled-Evolution/gopal) - OPA/Rego policy library with 29 tested checks across 19 EU AI Act articles.
+- [zero-egress-compliance-gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - Zero-egress GitHub Action for EU AI Act Art. 50/27 checks, SARIF 2.1.0, and signed receipts.
 
 ### Reference Implementations
 
