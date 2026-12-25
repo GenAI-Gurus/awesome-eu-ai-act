@@ -159,6 +159,7 @@
 - [AIComplianceHub](https://www.aicompliancehub.nl/) - Dutch-language EU AI Act platform: AI register, risk classification, AI literacy e-learning.
 - [AI Disclosure Kit](https://disclosekit.com) - Generates Article 50 disclosure templates for AI transparency notices.
 - [Tellmark](https://tellmark.si) - Article 50 marking: C2PA for AI images, audio and video, invisible watermarks on images and audio.
+- [Fileverity](https://fileverity.com/) - Reads C2PA Content Credentials and watermarks, and detects unmarked AI images, text and voice.
 - [AI Interaction Transparency Snippets](https://github.com/NlDev-hub/ai-interaction-transparency-snippets) - Source-traced examples for AI-chat and synthetic-content notices.
 - [AI-Label](https://www.ai-label.app/en/) - Browser and Shopify tools for adding a visible AI icon and text to images, with a free tier.
 - [The AI Act Clock](https://ascentis-ai.com/ai-act-clock/) - AI Act obligation and deadline questionnaire with an open JSON ruleset.
