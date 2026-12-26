@@ -172,7 +172,7 @@
 - [AI Register](https://harishindl.github.io/ai-register/) - Browser-based AI inventory and Article 4 AI literacy record with audit report and Excel export.
 - [AI Literacy Check (Art. 4)](https://lerider.com/kennis/ai-literacy-check/) - Nine-question self-check for Article 4 literacy measures and supporting records.
 - [AI Chatbot Notice Check](https://ergini.com/tools/ai-chatbot-notice) - Checks if a chatbot or phone bot needs an Article 50(1) notice, with wording to paste (EN, DE).
-
+- [TDMRep AI Opt-Out Studio](https://tdmrep.velvetjourneys.online/) - Browser-local W3C TDMRep (`tdm:reservation = 1`) inspector and patcher for PDF, PDF/A, and EPUB 3 under EU AI Act Art. 53(1)(c) and German § 44b UrhG (zero file uploads, verified 144/144 rules in veraPDF 1.28.2 -f 2b).
 ---
 
 ## Open-Source Projects
