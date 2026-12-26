@@ -172,7 +172,7 @@
 - [AI Register](https://harishindl.github.io/ai-register/) - Browser-based AI inventory and Article 4 AI literacy record with audit report and Excel export.
 - [AI Literacy Check (Art. 4)](https://lerider.com/kennis/ai-literacy-check/) - Nine-question self-check for Article 4 literacy measures and supporting records.
 - [AI Chatbot Notice Check](https://ergini.com/tools/ai-chatbot-notice) - Checks if a chatbot or phone bot needs an Article 50(1) notice, with wording to paste (EN, DE).
-- [KlarStack](https://klarstack.com/en) - Free generator for an embeddable AI transparency badge for Article 50 notices (tool in German).
+- [KlarStack](https://klarstack.com/en) - Free decision tree and generator for Article 50 transparency notices, with text and HTML to paste (tool in German).
 
 ---
 
