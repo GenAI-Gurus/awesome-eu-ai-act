@@ -355,6 +355,7 @@ Practical templates, checklists, and assessment materials for AI Act readiness, 
 - [AI Policy Guide for Small Businesses (Chartia)](https://chartia.fr/modele-charte-ia) - French overview of seven staff AI policy clauses, with free previews and a paid kit.
 - [EU AI Act Recruitment Checklist (Northstar)](https://northstar.builtbyangelo.co/eu-ai-act-recruitment-checklist.html) - Free Annex III CV-screening checklist with vendor questions and a worked evidence example.
 - [hireburn](https://github.com/arsentev-ai/hireburn) - Python CLI checking AI-interview disclosure in hiring (Annex III) against EU and US rules. MIT.
+- [EU AI Act Duties by Role (Dynack)](https://dynack.com/eu-ai-act-deadlines/) - Duties and dates by operator role after Regulation (EU) 2026/1744, with free Excel list.
 
 ### FRIA Templates (Fundamental Rights Impact Assessment)
 
