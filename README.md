@@ -315,6 +315,7 @@
 
 ### Data Protection Authorities
 
+- [AEPD GDPR and AI Guide (Spain)](https://www.aepd.es/guias/adecuacion-rgpd-ia.pdf) - Spain's data protection authority guide to GDPR compliance for AI processing.
 - [EDPB Opinion 28/2024 on AI Models and GDPR](https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en) - EDPB position on AI model anonymity, legitimate interest as legal basis, and unlawful training data.
 
 ### OECD & International
