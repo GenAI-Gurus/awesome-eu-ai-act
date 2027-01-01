@@ -234,6 +234,7 @@
 - [OpenProxyAI](https://github.com/Rayyan-Oumlil/OpenProxyAI) - Open-source LLM gateway with data-class routing, policy blocks and an audit trail.
 - [Verdict Ledger](https://github.com/huv0310-arch/verdict-ledger) - Hash-chained AI decision log with HMAC-authenticated checkpoints and challenge receipts.
 - [AgentLeak](https://github.com/yagobski/agentleak) - Tests agents for data leaks locally and flags GDPR controls and AI Act Article 10 for review.
+- [Talon](https://github.com/dativo-io/talon) - Self-hosted Go control plane: one AI policy, human approval, tamper-evident decision records.
 
 ### AGT Implementation References
 
